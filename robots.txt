@@ -1,0 +1,9 @@
+# Robots.txt generated with Open Sign
+# Website: https://origingroup.agency
+
+User-agent: *
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+Sitemap: https://origingroup.agency/sitemap.xml
