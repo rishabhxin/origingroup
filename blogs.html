@@ -44,6 +44,20 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+	<noscript>
+        <style>
+            #tt-page-transition, #magic-cursor, .tt-style-switch, #tt-m-menu-toggle-btn-wrap { display: none !important; }
+            body, a, button, label { cursor: auto !important; }
+            .og-noscript-menu { display: none; }
+            @media (max-width: 1024px) {
+                .og-noscript-menu { display: block; position: relative; z-index: 100; }
+                .og-noscript-menu summary { cursor: pointer; font-size: 14px; list-style: none; }
+                .og-noscript-menu summary::-webkit-details-marker { display: none; }
+                .og-noscript-menu nav { position: absolute; right: 0; top: calc(100% + 12px); width: 200px; padding: 16px; border: 1px solid var(--og-blog-border-strong); border-radius: var(--og-blog-radius); background: var(--tt-bg-color); }
+                .og-noscript-menu nav a { display: block; padding: 5px 0; color: var(--tt-text-color); font-size: 14px; text-decoration: none; }
+            }
+        </style>
+    </noscript>
 </head>
 
 <body id="body" class="tt-transition tt-magic-cursor tt-smooth-scroll og-blog-page"
@@ -110,7 +124,21 @@
 					</div>
 
 					<div class="tt-header-col tt-header-col-right">
-						<div id="tt-m-menu-toggle-btn-wrap">
+						<noscript>
+                            <details class="og-noscript-menu">
+                                <summary>Menu</summary>
+                                <nav aria-label="Primary Navigation">
+                                    <a href="/index.html">Home</a>
+                                    <a href="/who-we-are.html">Who we are</a>
+                                    <a href="/services.html">Services</a>
+                                    <a href="/portfolio.html">Portfolio</a>
+                                    <a href="/blogs.html">Blog</a>
+                                    <a href="/sitemap-generator.html">Sitemap Generator</a>
+                                    <a href="/contact.html">Collaborate</a>
+                                </nav>
+                            </details>
+                        </noscript>
+                        <div id="tt-m-menu-toggle-btn-wrap">
 							<div class="tt-m-menu-toggle-btn-text">
 								<span class="tt-m-menu-text-menu">Menu</span>
 								<span class="tt-m-menu-text-close">Close</span>
@@ -166,45 +194,119 @@
 						<!-- Category Navigation & Search -->
 						<div class="og-blog-controls">
 							<div class="og-blog-controls-inner">
-								<nav class="og-cat-nav" id="og-cat-nav" aria-label="Blog Categories"></nav>
-								<div class="og-search-wrap">
-									<i class="fa-solid fa-magnifying-glass og-search-icon" aria-hidden="true"></i>
-									<input type="search" id="og-blog-search" class="og-search-input" placeholder="Search articles..." aria-label="Search articles">
-									<button type="button" id="og-search-clear" class="og-search-clear" aria-label="Clear search">
-										<i class="fa-solid fa-xmark" aria-hidden="true"></i>
-									</button>
-								</div>
+								<form class="og-cat-nav" id="og-category-form" role="radiogroup" aria-label="Blog Categories">
+                                <span class="og-filter-option">
+                                    <input type="radio" class="og-filter-radio" name="og-category" id="og-filter-all-articles" value="All Articles" checked>
+                                    <label class="og-cat-btn" for="og-filter-all-articles">All Articles</label>
+                                </span>
+                                <span class="og-filter-option">
+                                    <input type="radio" class="og-filter-radio" name="og-category" id="og-filter-branding" value="Branding">
+                                    <label class="og-cat-btn" for="og-filter-branding">Branding</label>
+                                </span>
+                                <span class="og-filter-option">
+                                    <input type="radio" class="og-filter-radio" name="og-category" id="og-filter-digital-marketing" value="Digital Marketing">
+                                    <label class="og-cat-btn" for="og-filter-digital-marketing">Digital Marketing</label>
+                                </span>
+                                <span class="og-filter-option">
+                                    <input type="radio" class="og-filter-radio" name="og-category" id="og-filter-seo-geo" value="SEO &amp; GEO">
+                                    <label class="og-cat-btn" for="og-filter-seo-geo">SEO &amp; GEO</label>
+                                </span>
+                                <span class="og-filter-option">
+                                    <input type="radio" class="og-filter-radio" name="og-category" id="og-filter-social-media" value="Social Media">
+                                    <label class="og-cat-btn" for="og-filter-social-media">Social Media</label>
+                                </span>
+                                <span class="og-filter-option">
+                                    <input type="radio" class="og-filter-radio" name="og-category" id="og-filter-influencer-marketing" value="Influencer Marketing">
+                                    <label class="og-cat-btn" for="og-filter-influencer-marketing">Influencer Marketing</label>
+                                </span>
+                                <span class="og-filter-option">
+                                    <input type="radio" class="og-filter-radio" name="og-category" id="og-filter-technology" value="Technology">
+                                    <label class="og-cat-btn" for="og-filter-technology">Technology</label>
+                                </span>
+                                <span class="og-filter-option">
+                                    <input type="radio" class="og-filter-radio" name="og-category" id="og-filter-creative-design" value="Creative &amp; Design">
+                                    <label class="og-cat-btn" for="og-filter-creative-design">Creative &amp; Design</label>
+                                </span>
+                                <span class="og-filter-option">
+                                    <input type="radio" class="og-filter-radio" name="og-category" id="og-filter-industry-insights" value="Industry Insights">
+                                    <label class="og-cat-btn" for="og-filter-industry-insights">Industry Insights</label>
+                                </span>
+                            </form>
 							</div>
 						</div>
 
 						<!-- Featured Article -->
-						<div id="og-featured-section" class="og-featured-section"></div>
+						<div id="og-featured-section" class="og-featured-section">
+                        <a href="/blogs/how-origin-group-helps-businesses-with-ai-seo-and-geo.html" class="og-featured-card">
+                            <div class="og-featured-media">
+                                <img src="assets/img/blog/ogb1.png" alt="AI search visibility and digital marketing strategy represented through an editorial workspace" width="1200" height="750" fetchpriority="high">
+                            </div>
+                            <div class="og-featured-content">
+                                <div class="og-featured-meta-top">
+                                    <span class="og-cat-label">SEO &amp; GEO</span>
+                                    <span class="og-featured-pill">Featured</span>
+                                </div>
+                                <h2 class="og-featured-title">Search Is Changing. Is Your Business Ready for AI SEO and GEO?</h2>
+                                <p class="og-featured-excerpt">People are no longer relying only on Google to discover businesses. They&#x27;re asking ChatGPT, Gemini, and Perplexity for answers and recommendations. Discover how Origin Group helps businesses improve their visibility with AI SEO and Generative Engine Optimization.</p>
+                                <div class="og-meta-row">
+                                    <time datetime="2026-12-09">December 9, 2026</time>
+                                    <span class="og-meta-dot">&bull;</span>
+                                    <span>6 min read</span>
+                                </div>
+                                <span class="og-read-more">Read Article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                            </div>
+                        </a>
+                    </div>
 
 						<!-- Grid Header -->
 						<div class="og-grid-header">
 							<h2 class="og-grid-heading">Latest Stories</h2>
-							<span id="og-grid-count" class="og-grid-count"></span>
+							<span id="og-grid-count" class="og-grid-count">
+                            <span class="og-count" data-count="all-articles">0 articles</span>
+                            <span class="og-count" data-count="branding">0 articles</span>
+                            <span class="og-count" data-count="digital-marketing">0 articles</span>
+                            <span class="og-count" data-count="seo-geo">1 article</span>
+                            <span class="og-count" data-count="social-media">0 articles</span>
+                            <span class="og-count" data-count="influencer-marketing">0 articles</span>
+                            <span class="og-count" data-count="technology">0 articles</span>
+                            <span class="og-count" data-count="creative-design">0 articles</span>
+                            <span class="og-count" data-count="industry-insights">0 articles</span>
+                        </span>
 						</div>
 
 						<!-- Article Grid -->
-						<div id="og-blog-grid" class="og-blog-grid"></div>
+						<div id="og-blog-grid" class="og-blog-grid">
+                        <!-- To add a new blog: duplicate the card below, remove data-featured,
+                             choose its data-category from the category radio IDs (without og-filter-),
+                             change its link/title/excerpt/image/date/reading time, and update the
+                             All Articles and corresponding category counts above.
+                             The full article belongs in a separate HTML file. -->
+                        <a href="/blogs/how-origin-group-helps-businesses-with-ai-seo-and-geo.html" class="og-card" data-category="seo-geo" data-featured>
+                            <div class="og-card-media">
+                                <img src="assets/img/blog/ogb1.png" alt="AI search visibility and digital marketing strategy represented through an editorial workspace" width="1200" height="750" loading="lazy">
+                            </div>
+                            <div class="og-card-body">
+                                <span class="og-cat-label">SEO &amp; GEO</span>
+                                <h3 class="og-card-title">Search Is Changing. Is Your Business Ready for AI SEO and GEO?</h3>
+                                <p class="og-card-excerpt">People are no longer relying only on Google to discover businesses. They&#x27;re asking ChatGPT, Gemini, and Perplexity for answers and recommendations. Discover how Origin Group helps businesses improve their visibility with AI SEO and Generative Engine Optimization.</p>
+                                <div class="og-card-footer">
+                                    <span><time datetime="2026-12-09">December 9, 2026</time> &middot; 6 min read</span>
+                                    <span class="og-read-more">Read <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
 
 						<!-- Empty State -->
 						<div id="og-empty-state" class="og-empty-state" role="status">
 							<h3>No matching articles found</h3>
 							<p>Try a different keyword or switch back to All Articles.</p>
-							<button type="button" id="og-reset-filters" class="tt-btn tt-btn-outline tt-magnetic-item">
-								<span data-hover="Reset Filters">Reset Filters</span>
-							</button>
+							<button type="reset" form="og-category-form" id="og-reset-filters" class="tt-btn tt-btn-outline tt-magnetic-item">
+                                <span data-hover="Reset Filters">Reset Filters</span>
+                            </button>
 						</div>
 
-						<!-- Load More Pagination -->
-						<div id="og-pagination-wrap" class="og-pagination-wrap">
-							<button type="button" id="og-load-more" class="tt-btn tt-btn-outline tt-magnetic-item">
-								<span data-hover="Load More Articles">Load More Articles</span>
-							</button>
-							<span id="og-pagination-info" class="og-pagination-info"></span>
-						</div>
+						<!-- Add static pagination links here when more listing pages are needed. -->
 
 						<!-- Bottom CTA -->
 						<div class="og-editorial-cta">
@@ -326,8 +428,6 @@
 
 	<script src="assets/js/elements.js"></script>
 	<script src="assets/js/theme.js"></script>
-	<script src="assets/js/blog-data.js"></script>
-	<script src="assets/js/blog.js"></script>
 
 </body>
 </html>
