@@ -418,7 +418,7 @@
 		// Author Box
 		const authorImg = document.getElementById('og-author-avatar');
 		if (authorImg) {
-			authorImg.src = article.authorAvatar || 'assets/img/blog/avatar.png';
+			authorImg.src = article.authorAvatar || '/assets/img/blog/avatar.png';
 			authorImg.alt = article.author || 'Origin Editorial Team';
 		}
 		setText('og-author-name', article.author || 'Origin Editorial Team');

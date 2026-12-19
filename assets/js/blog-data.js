@@ -19,14 +19,14 @@ window.ORIGIN_BLOG_DATA = [
   category: "SEO & GEO",
   excerpt:
     "People are no longer relying only on Google to discover businesses. They're asking ChatGPT, Gemini, and Perplexity for answers and recommendations. Discover how Origin Group helps businesses improve their visibility with AI SEO and Generative Engine Optimization.",
-  featuredImage: "assets/img/blog/ogb1.png",
+  featuredImage: "/assets/img/blog/ogb1.png",
   featuredImageAlt:
     "AI search visibility and digital marketing strategy represented through an editorial workspace",
   publishedDate: "2026-12-09",
   updatedDate: "2026-12-09",
   author: "Origin Editorial Team",
   authorRole: "Strategy & Growth Desk",
-  authorAvatar: "assets/img/blog/avatar.png",
+  authorAvatar: "/assets/img/blog/avatar.png",
   authorBio:
     "The Origin Editorial Team writes about brand building, digital growth, search evolution, and design systems from our studio in Mumbai.",
   readingTime: "6 min read",
